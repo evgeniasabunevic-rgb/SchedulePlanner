@@ -1,0 +1,6 @@
+@SchedulePlanner.API_HostAddress = http://localhost:5083
+
+GET {{SchedulePlanner.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

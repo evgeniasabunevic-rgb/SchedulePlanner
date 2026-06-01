@@ -1,0 +1,11 @@
+C:\DIPLOM\SchedulePlanner.Shared\bin\Debug\net10.0\SchedulePlanner.Shared.deps.json
+C:\DIPLOM\SchedulePlanner.Shared\bin\Debug\net10.0\SchedulePlanner.Shared.dll
+C:\DIPLOM\SchedulePlanner.Shared\bin\Debug\net10.0\SchedulePlanner.Shared.pdb
+C:\DIPLOM\SchedulePlanner.Shared\obj\Debug\net10.0\SchedulePlanner.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\DIPLOM\SchedulePlanner.Shared\obj\Debug\net10.0\SchedulePlanner.Shared.AssemblyInfoInputs.cache
+C:\DIPLOM\SchedulePlanner.Shared\obj\Debug\net10.0\SchedulePlanner.Shared.AssemblyInfo.cs
+C:\DIPLOM\SchedulePlanner.Shared\obj\Debug\net10.0\SchedulePlanner.Shared.csproj.CoreCompileInputs.cache
+C:\DIPLOM\SchedulePlanner.Shared\obj\Debug\net10.0\SchedulePlanner.Shared.dll
+C:\DIPLOM\SchedulePlanner.Shared\obj\Debug\net10.0\refint\SchedulePlanner.Shared.dll
+C:\DIPLOM\SchedulePlanner.Shared\obj\Debug\net10.0\SchedulePlanner.Shared.pdb
+C:\DIPLOM\SchedulePlanner.Shared\obj\Debug\net10.0\ref\SchedulePlanner.Shared.dll

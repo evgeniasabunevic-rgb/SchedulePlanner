@@ -1,0 +1,14 @@
+C:\DIPLOM\SchedulePlanner.BD\bin\Debug\net10.0\SchedulePlanner.BD.deps.json
+C:\DIPLOM\SchedulePlanner.BD\bin\Debug\net10.0\SchedulePlanner.BD.runtimeconfig.json
+C:\DIPLOM\SchedulePlanner.BD\bin\Debug\net10.0\SchedulePlanner.BD.dll
+C:\DIPLOM\SchedulePlanner.BD\bin\Debug\net10.0\SchedulePlanner.BD.pdb
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\SchedulePlanner.BD.csproj.AssemblyReference.cache
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\SchedulePlanner.BD.GeneratedMSBuildEditorConfig.editorconfig
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\SchedulePlanner.BD.AssemblyInfoInputs.cache
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\SchedulePlanner.BD.AssemblyInfo.cs
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\SchedulePlanner.BD.csproj.CoreCompileInputs.cache
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\SchedulePlanner.BD.dll
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\refint\SchedulePlanner.BD.dll
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\SchedulePlanner.BD.pdb
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\SchedulePlanner.BD.genruntimeconfig.cache
+C:\DIPLOM\SchedulePlanner.BD\obj\Debug\net10.0\ref\SchedulePlanner.BD.dll
